@@ -17,8 +17,8 @@
         "en": "Shihab App's apps in one place: install and update them, signed by Shihab App."
       },
       "features": {
-        "ar": ["كل تطبيقات شهاب آب الرسمية في مكان واحد", "كل ملف يُفحص بتوقيع شهاب آب قبل تثبيته", "تحديث الكل بضغطة، وتلقائيًا على Wi-Fi إن شئت", "بلا حساب ولا جمع بيانات"],
-        "en": ["Every official Shihab App app in one place", "Every file is checked against Shihab App's signature before install", "Update all in one tap, or automatically on Wi-Fi if you like", "No account, no data collection"]
+        "ar": ["كل تطبيقات شهاب آب الرسمية في مكان واحد", "كل ملف يُفحص بتوقيع شهاب آب قبل تثبيته", "تحديث الكل بضغطة، وتلقائيًا على Wi-Fi إن شئت", "بلا حساب، وعدّ مجهول للأجهزة فقط يمكنك إيقافه"],
+        "en": ["Every official Shihab App app in one place", "Every file is checked against Shihab App's signature before install", "Update all in one tap, or automatically on Wi-Fi if you like", "No account; only an anonymous device count you can turn off"]
       },
       "category": "tools",
       "android": { "repo": "shihab-store-releases", "asset": "ShihabStore-android", "package": "app.shihab.store", "minSdk": 24, "signerSha256": "a3fbf54f4435d61562df0370fe0073e3392bb31c684daf441358fca54af48dda" }
