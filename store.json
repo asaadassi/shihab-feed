@@ -209,7 +209,63 @@
         "en": "Offline marks entry for Sabr Awqaf."
       },
       "category": "education",
+      "listed": false,
       "windows": { "repo": "shihabawqaf-entry-releases", "asset": "ShihabAwqafEntry-Setup-*.exe", "innoAppId": "{2C9285DD-5733-4D61-86D4-DA3B54583C6D}" }
+    },
+    {
+      "id": "SabrAwqafViewer",
+      "name": { "ar": "سبر الأوقاف", "en": "Sabr Awqaf" },
+      "about": {
+        "ar": "تطبيق العرض لمشرِفي سبر الأوقاف.",
+        "en": "The supervisors' viewer for Sabr Awqaf."
+      },
+      "category": "education",
+      "listed": false,
+      "android": { "repo": "shihabawqaf-android-releases", "asset": "ShihabAwqafViewer-android", "package": "com.shihabapp.awqaf.viewer", "minSdk": 26, "signerSha256": "a3fbf54f4435d61562df0370fe0073e3392bb31c684daf441358fca54af48dda" }
+    },
+    {
+      "id": "EduPark",
+      "name": { "ar": "EDU Park", "en": "EDU Park" },
+      "about": {
+        "ar": "تطبيق الطالب لمعهد EDU Park: كورسات مشفّرة على الجوال.",
+        "en": "EDU Park's student app: encrypted courses on the phone."
+      },
+      "category": "education",
+      "listed": false,
+      "android": { "repo": "shihab-courses-releases", "asset": "ShihabLms-edupark", "package": "com.Perfect.center.edu.park", "tagPrefix": "shihablms-edupark", "minSdk": 26, "signerSha256": "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de" }
+    },
+    {
+      "id": "EduParkPC",
+      "name": { "ar": "EDU Park للكمبيوتر", "en": "EDU Park for PC" },
+      "about": {
+        "ar": "تطبيق الطالب على ويندوز لمعهد EDU Park.",
+        "en": "EDU Park's student app for Windows."
+      },
+      "category": "education",
+      "listed": false,
+      "windows": { "repo": "shihab-courses-releases", "asset": "ShihabLms-PC-edupark-Setup-*.exe", "tagPrefix": "shihablms-pc-edupark", "innoAppId": "{E89A9535-D15E-56C8-93DE-E17D4214D34D}" }
+    },
+    {
+      "id": "Elmam",
+      "name": { "ar": "إلمام", "en": "Elmam" },
+      "about": {
+        "ar": "تطبيق الطالب لمعهد إلمام: كورسات مشفّرة على الجوال.",
+        "en": "Elmam's student app: encrypted courses on the phone."
+      },
+      "category": "education",
+      "listed": false,
+      "android": { "repo": "shihab-courses-releases", "asset": "ShihabLms-elmam", "package": "com.shihabapp.shihablms.elmam", "tagPrefix": "shihablms-elmam", "minSdk": 26, "signerSha256": "2421e492dcc6b6058a32aca9932d89254fa4ea00cb12e1a142aedf18684c8aaf" }
+    },
+    {
+      "id": "ElmamPC",
+      "name": { "ar": "إلمام للكمبيوتر", "en": "Elmam for PC" },
+      "about": {
+        "ar": "تطبيق الطالب على ويندوز لمعهد إلمام.",
+        "en": "Elmam's student app for Windows."
+      },
+      "category": "education",
+      "listed": false,
+      "windows": { "repo": "shihab-courses-releases", "asset": "ShihabLms-PC-elmam-Setup-*.exe", "tagPrefix": "shihablms-pc-elmam", "innoAppId": "{58F5E34F-D1E3-516B-8BCF-E1DBCBD5641E}" }
     }
   ]
 }
