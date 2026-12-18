@@ -107,6 +107,16 @@
       "windows": { "repo": "shihabcoach-releases", "asset": "ShihabCoach-Setup-*.exe", "innoAppId": "{8C4F2A61-3B7E-4D19-A5C2-6E0F9B1D7A34}" }
     },
     {
+      "id": "ShihabComments",
+      "name": { "ar": "تعليقات", "en": "Shihab Comments" },
+      "about": {
+        "ar": "إضافة OBS تعرض تعليقات بث فيسبوك داخل البرنامج، بلا نافذة دردشة.",
+        "en": "OBS plugin that shows Facebook Live comments inside OBS, with no chat window."
+      },
+      "category": "streaming",
+      "windows": { "repo": "shihab-comments-releases", "asset": "shihab-comments-*-windows-x64-installer.exe", "innoAppId": "{B4E8D2A1-7C5F-4E9B-8A31-6F0D9C2E5847}}", "closeFirst": "OBS" }
+    },
+    {
       "id": "Warshat",
       "name": { "ar": "ورشات", "en": "Warshat" },
       "about": {
@@ -137,6 +147,36 @@
       "android": { "repo": "shihabsiraj-android-releases", "asset": "ShihabSiraj-android", "package": "app.shihab.siraj", "minSdk": 26, "signerSha256": "a3fbf54f4435d61562df0370fe0073e3392bb31c684daf441358fca54af48dda" }
     },
     {
+      "id": "ShihabLms",
+      "name": { "ar": "إدارة المعهد", "en": "Shihab LMS" },
+      "about": {
+        "ar": "برنامج المعهد على ويندوز: الكورسات والطلاب والأكواد والتراخيص.",
+        "en": "The institute's Windows app: courses, students, codes and licences."
+      },
+      "category": "education",
+      "windows": { "repo": "shihab-courses-releases", "asset": "ShihabLms-Setup-*.exe", "tagPrefix": "shihablms-win", "innoAppId": "{6E3B9A47-2C5D-4F18-9B7E-0D4A1C8F2E63}" }
+    },
+    {
+      "id": "ShihabLmsStaff",
+      "name": { "ar": "موظفو المعهد", "en": "Shihab LMS Staff" },
+      "about": {
+        "ar": "تطبيق موظفي المعهد على أندرويد: الطلاب والأكواد والمتابعة من الهاتف.",
+        "en": "The institute staff Android app: students, codes and follow-up from the phone."
+      },
+      "category": "education",
+      "android": { "repo": "shihab-courses-releases", "asset": "ShihabLms-staff", "package": "com.shihabapp.shihablms.staff", "tagPrefix": "shihablms-staff", "minSdk": 26, "signerSha256": "d5c256eb49ead5b28abe8da52475d56dd3a910f38077342b9ab2505d57906b5e" }
+    },
+    {
+      "id": "Dhikra",
+      "name": { "ar": "ذكرى", "en": "Dhikra" },
+      "about": {
+        "ar": "سجّل أعمالك اليومية، وتابع نقاطك وترتيبك في مسابقات حلقتك.",
+        "en": "Record your daily deeds, and follow your points and rank in your circle's contests."
+      },
+      "category": "education",
+      "android": { "repo": "shihab-dhikra-releases", "asset": "Dhikra-android", "package": "com.shihabapp.dhikra", "minSdk": 26, "signerSha256": "a3fbf54f4435d61562df0370fe0073e3392bb31c684daf441358fca54af48dda" }
+    },
+    {
       "id": "ShihabBarcode",
       "name": { "ar": "باركود", "en": "Barcode" },
       "about": {
@@ -150,16 +190,16 @@
     {
       "id": "Liwan",
       "name": { "ar": "ليوان", "en": "Liwan" },
-      "about": { "ar": "دليل العقارات من شهاب آب.", "en": "The property guide from Shihab App." },
+      "about": { "ar": "تطبيق الزوار لدليل عقارات مكتب حسان وسرميني.", "en": "The visitor app for Hassan and Sarmini's property listings." },
       "category": "property",
-      "android": { "repo": "liwan-releases", "asset": "Liwan-android", "package": "" }
+      "android": { "repo": "liwan-releases", "asset": "Liwan-sarmini-android", "package": "com.shihabapp.liwan.sarmini", "tagPrefix": "liwan-sarmini", "minSdk": 24, "signerSha256": "a3fbf54f4435d61562df0370fe0073e3392bb31c684daf441358fca54af48dda" }
     },
     {
       "id": "LiwanAdmin",
       "name": { "ar": "ليوان للإدارة", "en": "Liwan Admin" },
       "about": { "ar": "تطبيق الوكلاء ومدير المكتب في ليوان.", "en": "Liwan's app for agents and the office manager." },
       "category": "property",
-      "android": { "repo": "liwan-releases", "asset": "Liwan-admin-android", "package": "" }
+      "android": { "repo": "liwan-releases", "asset": "Liwan-admin-android", "package": "com.shihabapp.liwan.admin", "tagPrefix": "liwan-admin", "minSdk": 24, "signerSha256": "a3fbf54f4435d61562df0370fe0073e3392bb31c684daf441358fca54af48dda" }
     },
     {
       "id": "ShihabFTP",
@@ -200,6 +240,16 @@
       },
       "category": "tools",
       "windows": { "repo": "shihab-alaq-releases", "asset": "ShihabAlaq-Setup-*.exe", "innoAppId": "{5B7E1C3A-9D24-4F6B-8A1E-2C7D9F0B4E61}" }
+    },
+    {
+      "id": "ShihabAtheer",
+      "name": { "ar": "أثير", "en": "Atheer" },
+      "about": {
+        "ar": "لوحة تحكم بأجهزة الصوت في ويندوز: الإخراج والإدخال والاختبار والتثبيت في مكان واحد.",
+        "en": "Windows audio control panel: outputs, inputs, testing and device lock in one place."
+      },
+      "category": "tools",
+      "windows": { "repo": "ShihabAtheer-releases", "asset": "ShihabAtheer-Setup-*.exe", "innoAppId": "{B4DA79F9-765E-4C5B-9CCA-792885AA325F}" }
     },
     {
       "id": "SabrAwqafEntry",
