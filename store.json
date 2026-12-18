@@ -158,7 +158,7 @@
     },
     {
       "id": "ShihabLmsStaff",
-      "name": { "ar": "موظفو المعهد", "en": "Shihab LMS Staff" },
+      "name": { "ar": "إدارة المعهد", "en": "Shihab LMS Admin" },
       "about": {
         "ar": "تطبيق موظفي المعهد على أندرويد: الطلاب والأكواد والمتابعة من الهاتف.",
         "en": "The institute staff Android app: students, codes and follow-up from the phone."
